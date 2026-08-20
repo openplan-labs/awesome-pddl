@@ -34,6 +34,10 @@ jobs:
           # links are valid (verified by hand) and stable.
           # --exclude emacswiki.org: times out from GitHub runner IPs even
           # at 60s, but resolves fine from elsewhere (verified by hand).
+          # --exclude planning.domains: same — it answers in under a second
+          # over plain http from a normal network and times out from runners.
+          # It is http-only: the https endpoints accept the connection and
+          # never reply, which is why the README links to http.
           args: >-
             --no-progress
             --max-retries 3
@@ -41,6 +45,7 @@ jobs:
             --accept 200..=299,403,429
             --exclude "https://jair\.org"
             --exclude "https://www\.emacswiki\.org"
+            --exclude "^http://(education\.)?planning\.domains"
             README.md
           fail: true
 
