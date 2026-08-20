@@ -38,6 +38,7 @@ jobs:
           args: >-
             --no-progress
             --max-retries 3
+            --timeout 60
             --accept 200..=299,403,429
             --exclude "https://jair\.org"
             --remap "https://github.com/openplan-labs/ https://github.com/APLA-Toolbox/"
