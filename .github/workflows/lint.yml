@@ -32,6 +32,8 @@ jobs:
           # --exclude jair.org: the JAIR server advertises but mishandles
           # HTTP/2, which lychee reports as a protocol error; the article
           # links are valid (verified by hand) and stable.
+          # --exclude emacswiki.org: times out from GitHub runner IPs even
+          # at 60s, but resolves fine from elsewhere (verified by hand).
           # --remap openplan-labs -> APLA-Toolbox: temporary bridge for the
           # org rename. GitHub redirects the old name after the rename, so
           # these remaps stay valid; remove them once the rename has landed.
@@ -41,6 +43,7 @@ jobs:
             --timeout 60
             --accept 200..=299,403,429
             --exclude "https://jair\.org"
+            --exclude "https://www\.emacswiki\.org"
             --remap "https://github.com/openplan-labs/ https://github.com/APLA-Toolbox/"
             --remap "https://raw.githubusercontent.com/openplan-labs/ https://raw.githubusercontent.com/APLA-Toolbox/"
             --remap "https://openplan-labs.github.io/ https://apla-toolbox.github.io/"
