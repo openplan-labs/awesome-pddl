@@ -13,7 +13,10 @@ want the check green on the first try.
 
 An entry should be:
 
-- **Real and reachable.** The link must resolve; CI runs a link checker.
+- **Real and reachable.** The link must resolve; CI runs a link checker. A
+  handful of hosts are excluded from it in `.github/workflows/lint.yml` --
+  they answer from a normal network but time out from GitHub runners -- so
+  those entries are verified by hand instead.
 - **About PDDL or automated planning.** A general AI library with a planning
   corner probably belongs elsewhere.
 - **Maintained or canonical.** Archived repos are fine when they are the
@@ -37,6 +40,8 @@ it.
 
 ## Checks that run on your PR
 
-- `awesome-lint` on `README.md` (format, ordering, badge, ToC),
+- `awesome-lint` on `README.md` (format, badge, and that the ToC matches the
+  headings -- it does *not* check ordering within a section, so that one is on
+  the reviewer),
 - `lychee` link checker over the README,
 - a freshness check that `docs/` matches the README.

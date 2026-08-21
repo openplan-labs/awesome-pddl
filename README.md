@@ -50,8 +50,8 @@ itself and the tooling around it. Browse it as a filterable directory at
 ## Editors
 
 - [myPDDL](https://github.com/Pold87/myPDDL) - PDDL modelling toolkit for Sublime Text with snippets, syntax highlighting, and type-diagram generation.
-- [pddl.vim](https://github.com/PontusHanssen/pddl.vim) - Vim syntax highlighting for PDDL files.
 - [PDDL mode for Emacs](https://www.emacswiki.org/emacs/PddlMode) - Emacs major mode with highlighting and templates for domains and problems.
+- [pddl.vim](https://github.com/PontusHanssen/pddl.vim) - Vim syntax highlighting for PDDL files.
 - [Planning.Domains Editor](https://editor.planning.domains) - Browser-based PDDL editor with plugins and cloud solver integration, no install required.
 - [VS Code PDDL](https://marketplace.visualstudio.com/items?itemName=jan-dolejsi.pddl) - Language support, planner integration, and plan visualization for Visual Studio Code.
 
@@ -96,12 +96,12 @@ itself and the tooling around it. Browse it as a filterable directory at
 
 ### Classical
 
-- [Fast Downward](https://www.fast-downward.org) - Heuristic-search planning system and the field's common research baseline; includes the LAMA configuration as an alias.
-- [FF](https://fai.cs.uni-saarland.de/hoffmann/ff.html) - Hoffmann's Fast-Forward planner, the classic enforced-hill-climbing system.
+- [Fast Downward](https://www.fast-downward.org) - Heuristic-search planning system built on the SAS+ representation (Helmert, 2006); widely used as a research base. Includes the LAMA configuration as an alias.
+- [FF](https://fai.cs.uni-saarland.de/hoffmann/ff.html) - Fast-Forward: enforced hill climbing on the relaxed-plan heuristic (Hoffmann & Nebel, 2001).
 - [Powerlifted](https://github.com/abcorrea/powerlifted) - Lifted heuristic-search planner that avoids grounding entirely.
-- [pyperplan](https://github.com/aibasel/pyperplan) - Lightweight STRIPS planner in Python, aimed at teaching and prototyping.
-- [Scorpion](https://github.com/jendrikseipp/scorpion) - Optimal classical planner using saturated cost partitioning, built on Fast Downward.
-- [SymK](https://github.com/speckdavid/symk) - Symbolic search planner for optimal and top-k planning, based on Fast Downward.
+- [pyperplan](https://github.com/aibasel/pyperplan) - STRIPS planner in Python, aimed at teaching and prototyping. Not built for performance.
+- [Scorpion](https://github.com/jendrikseipp/scorpion) - Fast Downward fork adding saturated cost partitioning over abstraction heuristics (Seipp & Helmert, 2018). Ships optimal and satisficing configurations.
+- [SymK](https://github.com/speckdavid/symk) - Symbolic bidirectional search on BDDs, for cost-optimal and top-k planning (Speck, Mattmüller & Nebel, 2020). Based on Fast Downward.
 
 ### Temporal and Numeric
 
@@ -115,14 +115,13 @@ itself and the tooling around it. Browse it as a filterable directory at
 ### Hierarchical
 
 - [GTPyhop](https://github.com/dananau/GTPyhop) - Goal-task-network planner in Python, successor of Pyhop.
-- [PANDA](https://panda-planner-dev.github.io/) - HTN planning framework from Ulm University, including the PANDA-pi engine.
-- [SHOP3](https://github.com/shop-planner/shop3) - Common Lisp HTN planner, successor of SHOP2.
+- [PANDA](https://panda-planner-dev.github.io/) - HTN planning framework from Ulm University (Höller et al., 2021), including the PANDA-pi engine.
+- [SHOP3](https://github.com/shop-planner/shop3) - Common Lisp HTN planner, successor of SHOP2 (Nau et al., 2003).
 
 ### Probabilistic and Nondeterministic
 
-- [Paladinus](https://github.com/ramonpereira/paladinus) - Iterative-depth planner for fully observable nondeterministic (FOND) problems.
-- [PROST](https://github.com/prost-planner/prost) - RDDL-based probabilistic planner and multiple IPPC winner.
-- [pyRDDLGym](https://github.com/pyrddlgym-project/pyRDDLGym) - Python simulator and gym-environment generator for RDDL problems.
+- [Paladinus](https://github.com/ramonpereira/paladinus) - Iterative depth-first search planner for fully observable nondeterministic (FOND) problems.
+- [PROST](https://github.com/prost-planner/prost) - RDDL-based probabilistic planner using UCT-style trial-based heuristic tree search (Keller & Eyerich, 2012). Won the IPPC discrete tracks in 2011 and 2014.
 
 ## Validation and Tools
 
@@ -136,6 +135,7 @@ itself and the tooling around it. Browse it as a filterable directory at
 ## Domain Collections
 
 - [classical-domains](https://github.com/AI-Planning/classical-domains) - Curated collection of classical planning domains in PDDL.
+- [pyRDDLGym](https://github.com/pyrddlgym-project/pyRDDLGym) - Python simulator and gym-environment generator for RDDL problems. A simulator, not a planner.
 - [ipc2020-domains](https://github.com/panda-planner-dev/ipc2020-domains) - Hierarchical (HDDL) domains from the IPC 2020 HTN track.
 - [pddl-examples](https://github.com/openplan-labs/pddl-examples) - Hand-written example domains plus a daily-synced mirror of the planning.domains classical collection.
 - [pddl-instances](https://github.com/potassco/pddl-instances) - PDDL benchmark instances from the IPCs 1998-2014, organized by competition.
@@ -144,7 +144,7 @@ itself and the tooling around it. Browse it as a filterable directory at
 ## Competitions
 
 - [ICAPS Competitions](https://www.icaps-conference.org/competitions/) - Index of all International Planning Competitions and related ICAPS competitions.
-- [IPC-5 (2006)](https://lpg.unibs.it/ipc-5/) - Historical IPC-5 site, where PDDL3 was introduced.
+- [IPC 2006 (IPC-5)](https://lpg.unibs.it/ipc-5/) - Historical IPC-5 site, where PDDL3 was introduced.
 - [IPC 2008](https://ipc08.icaps-conference.org) - Historical deterministic-track site with the PDDL 3.1 resources.
 - [IPC 2023](https://ipc2023.github.io) - Landing page linking all tracks of the 2023 International Planning Competition.
 - [IPC 2023 Classical](https://ipc2023-classical.github.io) - Classical (deterministic) track of IPC 2023.
@@ -156,7 +156,7 @@ itself and the tooling around it. Browse it as a filterable directory at
 
 - [An Introduction to the Planning Domain Definition Language](https://link.springer.com/book/10.1007/978-3-031-01584-7) - The reference textbook on PDDL itself (Haslum, Lipovetzky, Magazzeni & Muise, 2019).
 - [Automated Planning and Acting](https://projects.laas.fr/planning/) - Book site for Ghallab, Nau & Traverso (2016), with a free pre-publication PDF and lecture slides.
-- [The Deterministic Part of IPC-4](https://arxiv.org/abs/1109.5663) - Survey of the IPC-4 deterministic track and its PDDL 2.2 benchmarks (Hoffmann & Edelkamp).
+- [The Deterministic Part of IPC-4](https://arxiv.org/abs/1109.5663) - Survey of the IPC-4 deterministic track and its PDDL 2.2 benchmarks (Hoffmann & Edelkamp, JAIR 2005).
 - [The Fast Downward Planning System](https://jair.org/index.php/jair/article/view/10457) - Architecture paper for Fast Downward (Helmert, JAIR 2006).
 
 ## Community
