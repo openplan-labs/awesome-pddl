@@ -44,7 +44,7 @@ itself and the tooling around it. Browse it as a filterable directory at
 - [PDDL 3.1 BNF](http://pddl4j.imag.fr/repository/wiki/BNF-PDDL-3.1.pdf) - Complete corrected BNF definition of PDDL 3.1, prepared by Kovacs for IPC 2011.
 - [PDDL Reference](https://planning.wiki/ref) - Version-by-version syntax reference on planning.wiki, covering PDDL 1.2 through PDDL+.
 - [PDDL+](https://jair.org/index.php/jair/article/view/10471) - Mixed discrete-continuous planning with processes and events (Fox & Long, JAIR 2006).
-- [PPDDL 1.0](http://reports-archive.adm.cs.cmu.edu/anon/2004/CMU-CS-04-167.pdf) - Probabilistic PDDL used in the IPC-4 and IPC-5 probabilistic tracks (Younes & Littman, 2004).
+- [PPDDL 1.0](https://web.archive.org/web/2020/http://reports-archive.adm.cs.cmu.edu/anon/2004/CMU-CS-04-167.pdf) - Probabilistic PDDL used in the IPC-4 and IPC-5 probabilistic tracks (Younes & Littman, 2004).
 - [RDDL](https://users.cecs.anu.edu.au/~ssanner/IPPC_2011/RDDL.pdf) - Relational Dynamic Influence Diagram Language for factored probabilistic planning, used by the probabilistic IPCs since 2011 (Sanner, 2010).
 
 ## Editors
@@ -155,7 +155,7 @@ itself and the tooling around it. Browse it as a filterable directory at
 ## Courses, Books and Papers
 
 - [An Introduction to the Planning Domain Definition Language](https://link.springer.com/book/10.1007/978-3-031-01584-7) - The reference textbook on PDDL itself (Haslum, Lipovetzky, Magazzeni & Muise, 2019).
-- [Automated Planning and Acting](http://projects.laas.fr/planning/) - Book site for Ghallab, Nau & Traverso (2016), with a free pre-publication PDF and lecture slides.
+- [Automated Planning and Acting](https://projects.laas.fr/planning/) - Book site for Ghallab, Nau & Traverso (2016), with a free pre-publication PDF and lecture slides.
 - [The Deterministic Part of IPC-4](https://arxiv.org/abs/1109.5663) - Survey of the IPC-4 deterministic track and its PDDL 2.2 benchmarks (Hoffmann & Edelkamp).
 - [The Fast Downward Planning System](https://jair.org/index.php/jair/article/view/10457) - Architecture paper for Fast Downward (Helmert, JAIR 2006).
 
